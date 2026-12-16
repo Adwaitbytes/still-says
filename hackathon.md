@@ -13,12 +13,12 @@
 - **Auth:** none
 - **AI models:** none
 - **Started:** 2026-12-15T22:48:49Z
-- **Last updated:** 2026-12-16T21:28:31Z
+- **Last updated:** 2026-12-16T21:31:30Z
 
 ## Partner evidence
 
 - **Convex:** shared boards, versioned facts, numbered page reads, scheduled rechecks, hourly cleanup and the live screen (`convex/schema.ts`, `convex/boards.ts`, `convex/pages.ts`, `convex/crons.ts`, `src/BoardView.tsx`)
-- **Firecrawl:** reads each linked page fresh through the v2 scrape API when an API key is set; real public pages have been read on the development deployment, not yet on the live site (`convex/reader.ts`, `convex/pages.ts`)
+- **Firecrawl:** reads each linked page fresh through the v2 scrape API; checked with real public pages on the live site (`convex/reader.ts`, `convex/pages.ts`)
 
 ## Log
 
@@ -48,8 +48,9 @@ static hosting (`convex/convex.config.ts`). The desktop browser tests pass again
 the live URL (`tests/journey.spec.ts`). Reading live links is still off there until
 the Firecrawl key is set.
 
-### 2026-12-16 - working tree
-Read real pages through Firecrawl on the development deployment. A public event
+### 2026-12-16 - 3ce1358
+Read real pages through Firecrawl, first on the development deployment and then on
+the live site. A public event
 page came back in about three seconds and was marked right. After the start was
 moved, the same page was flagged for both its local time and its time in EST. An
 unrelated page read "Not sure" and a missing page reported its 404
