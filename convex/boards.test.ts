@@ -81,6 +81,12 @@ describe("boards", () => {
     expect(after.previous?.time).toBe("18:30");
   });
 
+  it("does not offer to read links when the reader key is blank", async () => {
+    vi.stubEnv("FIRECRAWL_API_KEY", "");
+    const t = setup();
+    expect((await view(t, await newBoard(t))).canReadLinks).toBe(false);
+  });
+
   it("stops a stale tab from silently overwriting a newer change", async () => {
     const t = setup();
     const boardId = await newBoard(t);

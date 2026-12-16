@@ -113,7 +113,7 @@ export const get = query({
       previous: history.length > 1 ? history[history.length - 2].facts : null,
       changedAt: history.length > 1 ? history[history.length - 1].at : null,
       canEdit: await holdsKey(ctx, board._id, args.key),
-      canReadLinks: env.FIRECRAWL_API_KEY !== undefined,
+      canReadLinks: Boolean(env.FIRECRAWL_API_KEY),
       pages: pages.map((page) => ({
         _id: page._id,
         label: page.label,
