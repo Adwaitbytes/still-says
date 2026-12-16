@@ -2,11 +2,13 @@
 
 Your event moved. Still Says shows which of your pages still give the old date, time or place, quotes the line, writes the correction in that page's own format, and clears the page only when the page itself has changed.
 
+**Live:** https://silent-sandpiper-95.convex.site
+
 ## Try it in a minute
 
 No account and no second person needed.
 
-1. Open the app. The poster is a made-up event with six practice pages.
+1. Open [the app](https://silent-sandpiper-95.convex.site). The poster is a made-up event with six practice pages.
 2. Press **Move the start to 7:30 PM**. Five pages now still say 6:30 PM, including one that says `18:30` and one that says `13:00 UTC`.
 3. On **Ticket page**, press **Edit this page**, change 6:30 to 7:30 and save. It is still marked out of date, because nobody has read it again.
 4. Press **Read again**. Now it clears. **Open page** shows the same words with your own eyes.
