@@ -1,0 +1,583 @@
+{
+ "capturedOn": "2026-12-16",
+ "directory": "https://www.astralcodexten.com/p/meetups-everywhere-2026-times-and",
+ "note": "Start times as published in two public places for the same event. Organiser names and contact details removed.",
+ "pairs": [
+  {
+   "city": "Abuja",
+   "directorySays": "Saturday, October 24th, 4:00 PM",
+   "eventPageSays": "2026-10-24 16:00",
+   "eventPage": "https://www.lesswrong.com/events/BrrnvzvtsCasDRJEE/abuja-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Jos",
+   "directorySays": "Saturday, October 31st, 10:00 AM",
+   "eventPageSays": "2026-10-31 10:00",
+   "eventPage": "https://www.lesswrong.com/events/fhxdWySMCmedDxhcP/jos-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Kaduna",
+   "directorySays": "Saturday, October 24th, 2:00 PM",
+   "eventPageSays": "2026-10-24 14:00",
+   "eventPage": "https://www.lesswrong.com/events/tixu5vfcYEu65akji/kaduna-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Doha",
+   "directorySays": "Friday, October 30th, 4:00 PM",
+   "eventPageSays": "2026-10-30 16:00",
+   "eventPage": "https://www.lesswrong.com/events/feLv6Fz8nXBwkMPf3/doha-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Dubai",
+   "directorySays": "Saturday, November 14th, 3:00 PM",
+   "eventPageSays": "2026-11-14 15:00",
+   "eventPage": "https://www.lesswrong.com/events/pCzeskwWed7xY2oPd/dubai-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Brisbane",
+   "directorySays": "Tuesday, October 27th, 6:00 PM",
+   "eventPageSays": "2026-10-27 18:00",
+   "eventPage": "https://www.lesswrong.com/events/425xGczF8FrfAPeE4/brisbane-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Canberra",
+   "directorySays": "Monday, November 2nd, 5:30 PM",
+   "eventPageSays": "2026-11-02 17:30",
+   "eventPage": "https://www.lesswrong.com/events/E3deiNztkDs3Xzn5p/canberra-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Hobart",
+   "directorySays": "Saturday, October 24th, 2:00 PM",
+   "eventPageSays": "2026-10-24 14:00",
+   "eventPage": "https://www.lesswrong.com/events/Zo9MC86Qe7jdydBnz/hobart-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Bengaluru",
+   "directorySays": "Sunday, October 18th, 4:00 PM",
+   "eventPageSays": "2026-10-18 16:00",
+   "eventPage": "https://www.lesswrong.com/events/H8aGN7iLBsJcoihju/bengaluru-acx-meetups-everywhere-fall-26"
+  },
+  {
+   "city": "Pune",
+   "directorySays": "Sunday, October 25th, 3:00 PM",
+   "eventPageSays": "2026-10-25 15:00",
+   "eventPage": "https://www.lesswrong.com/events/mjvG8uAQMAGiq3NnE/pune-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Nakameguro",
+   "directorySays": "Saturday, November 14th, 10:00 AM",
+   "eventPageSays": "2026-11-14 10:00",
+   "eventPage": "https://www.lesswrong.com/events/jfwCeDqBaCxPpqcJ7/tokyo-japan-acx-autumn-schelling-meetup-everywhere-2026"
+  },
+  {
+   "city": "Kuala Lumpur",
+   "directorySays": "Saturday, October 31st, 2:00 PM",
+   "eventPageSays": "2026-10-31 14:00",
+   "eventPage": "https://www.lesswrong.com/events/YpwRmdA6ad4numFyi/kuala-lumpur-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Auckland",
+   "directorySays": "Saturday, November 14th, 11:00 AM",
+   "eventPageSays": "2026-11-14 11:00",
+   "eventPage": "https://www.lesswrong.com/events/dWhxkP4vMvepqFbDz/auckland-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Wellington",
+   "directorySays": "Saturday, November 7th, 2:00 PM",
+   "eventPageSays": "2026-11-14 14:00",
+   "eventPage": "https://www.lesswrong.com/events/cgdjcwNvMo6KRhgzL/wellington-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Singapore",
+   "directorySays": "Sunday, October 25th, 3:00 PM",
+   "eventPageSays": "2026-10-25 15:00",
+   "eventPage": "https://www.lesswrong.com/events/bMiPNKnNecvo23tXB/singapore-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Seoul",
+   "directorySays": "Saturday, November 1st, 2:00 PM",
+   "eventPageSays": "2026-11-01 14:00",
+   "eventPage": "https://www.lesswrong.com/events/uyWrc6jJhJgxt786A/seoul-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Bangkok",
+   "directorySays": "Wednesday, October 28th, 8:00 PM",
+   "eventPageSays": "2026-10-29 03:00",
+   "eventPage": "https://www.lesswrong.com/events/PbKn2wAmNgCZ99up7/acx-lw-bkk-28-october"
+  },
+  {
+   "city": "Yerevan",
+   "directorySays": "Saturday, October 31st, 5:00 PM",
+   "eventPageSays": "2026-10-31 17:00",
+   "eventPage": "https://www.lesswrong.com/events/RXSwG3JdH2EgsxBvw/yerevan-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Vienna",
+   "directorySays": "Sunday, October 25th, 2:30 PM",
+   "eventPageSays": "2026-10-25 14:30",
+   "eventPage": "https://www.lesswrong.com/events/pBDEC6tD2g4xkuWeG/vienna-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Leuven",
+   "directorySays": "Tuesday, November 3rd, 7:00 PM",
+   "eventPageSays": "2026-11-03 19:00",
+   "eventPage": "https://www.lesswrong.com/events/8AoiDCBDGXmgKfyQy/leuven-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Copenhagen",
+   "directorySays": "Saturday, October 17th, 3:00 PM",
+   "eventPageSays": "2026-10-17 15:00",
+   "eventPage": "https://www.lesswrong.com/events/acQKRcMenH3rQFu25/solstice-astralcodexten-lesswrong-x-risk-meetup-3"
+  },
+  {
+   "city": "Tallinn",
+   "directorySays": "Saturday, November 7th, 6:00 PM",
+   "eventPageSays": "2026-11-07 18:00",
+   "eventPage": "https://www.lesswrong.com/events/xfNB4zgykhGT5DkQC/tallinn-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Bordeaux",
+   "directorySays": "Saturday, October 24th, 4:00 PM",
+   "eventPageSays": "2026-10-24 16:00",
+   "eventPage": "https://www.lesswrong.com/events/aYs7Z3rjXg2tHnrvs/bordeaux-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Montpellier",
+   "directorySays": "Thursday, October 22nd, 7:00 PM",
+   "eventPageSays": "2026-10-22 19:00",
+   "eventPage": "https://www.lesswrong.com/events/T3qQkrihKE9DED6kT/montpellier-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Bremen",
+   "directorySays": "Saturday, November 21st, 3:00 PM",
+   "eventPageSays": "2026-11-21 15:00",
+   "eventPage": "https://www.lesswrong.com/events/gXio6xsy8FJxsyPpw/bremen-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Erfurt",
+   "directorySays": "Sunday, November 22nd, 2:00 PM",
+   "eventPageSays": "2026-11-22 14:00",
+   "eventPage": "https://www.lesswrong.com/events/EbgJ9BkqKs935Q9Db/erfurt-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Hamburg",
+   "directorySays": "Sunday, November 1st, 2:30 PM",
+   "eventPageSays": "2026-11-01 14:30",
+   "eventPage": "https://www.lesswrong.com/events/vZYCDxJXaqfsyE5Yg/hamburg-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Köln",
+   "directorySays": "Saturday, November 14th, 5:00 PM",
+   "eventPageSays": "2026-11-14 17:00",
+   "eventPage": "https://www.lesswrong.com/events/NFTmFnBbxbmRP9vyy/lw-cologne-acx-everywhere-meetup"
+  },
+  {
+   "city": "Mannheim",
+   "directorySays": "Sunday, October 25th, 4:00 PM",
+   "eventPageSays": "2026-10-25 16:00",
+   "eventPage": "https://www.lesswrong.com/events/prD5ofEtxzF8qjdep/mannheim-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Munich",
+   "directorySays": "Saturday, November 21st, 12:00 PM",
+   "eventPageSays": "2026-11-21 13:00",
+   "eventPage": "https://www.lesswrong.com/events/FzHr3D3wKi2PTQRyv/acx-everywhere-munich-fall-2026-meetup"
+  },
+  {
+   "city": "Athens",
+   "directorySays": "Thursday, November 12th, 7:00 PM",
+   "eventPageSays": "2026-11-12 19:00",
+   "eventPage": "https://www.lesswrong.com/events/dstnJgnT5r5iwHgFK/athens-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Budapest",
+   "directorySays": "Sunday, November 15th, 2:00 PM",
+   "eventPageSays": "2026-11-15 14:00",
+   "eventPage": "https://www.lesswrong.com/events/ZcHvcEeyMCPJHqMT2/budapest-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Dublin",
+   "directorySays": "Saturday, October 17th, 6:30 PM",
+   "eventPageSays": "2026-10-17 18:30",
+   "eventPage": "https://www.lesswrong.com/events/T2L24DevmPhQetfdX/acx-dublin-meet-up-saturday-17th-october-2026"
+  },
+  {
+   "city": "Bologna",
+   "directorySays": "Sunday, October 25th, 4:45 PM",
+   "eventPageSays": "2026-10-25 16:45",
+   "eventPage": "https://www.lesswrong.com/events/i5gi4psPJCWTd9FJe/bologna-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Padova",
+   "directorySays": "Saturday, November 7th, 2:00 PM",
+   "eventPageSays": "2026-11-07 14:00",
+   "eventPage": "https://www.lesswrong.com/events/yG58oPrQwQ2QwqFm8/padova-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Turin/Torino",
+   "directorySays": "Saturday, November 21st, 2:00 PM",
+   "eventPageSays": "2026-11-21 14:00",
+   "eventPage": "https://www.lesswrong.com/events/euxajH5f9kaDyg7v6/turin-torino-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Riga",
+   "directorySays": "Tuesday, November 17th, 7:00 PM",
+   "eventPageSays": "2026-11-17 19:00",
+   "eventPage": "https://www.lesswrong.com/events/vtoqvHQS8okbkZFFK/riga-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Vilnius",
+   "directorySays": "Sunday, October 25th, 1:00 PM",
+   "eventPageSays": "2026-10-25 13:00",
+   "eventPage": "https://www.lesswrong.com/events/DcBe84Emrv6bv4qE6/acx-everywhere-fall-2026"
+  },
+  {
+   "city": "Utrecht",
+   "directorySays": "Saturday, October 17th, 2:00 PM",
+   "eventPageSays": "2026-10-17 14:00",
+   "eventPage": "https://www.lesswrong.com/events/F8sFqhpP97rJWhHJi/utrecht-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Lisbon",
+   "directorySays": "Saturday, October 17th, 3:00 PM",
+   "eventPageSays": "2026-10-17 15:00",
+   "eventPage": "https://www.lesswrong.com/events/trncXZBXLExaShJTj/acx-ea-lisbon-october-2026-meetup"
+  },
+  {
+   "city": "Porto",
+   "directorySays": "Saturday, October 17th, 3:00 PM",
+   "eventPageSays": "2026-10-17 15:00",
+   "eventPage": "https://www.lesswrong.com/events/NwyDkX72GGQXhYoXZ/porto-viana-do-castelo-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Timișoara",
+   "directorySays": "Friday, October 23rd, 7:00 PM",
+   "eventPageSays": "2026-10-23 19:00",
+   "eventPage": "https://www.lesswrong.com/events/27S98LofYGJwh7YZQ/timisoara-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Krasnoyarsk",
+   "directorySays": "Saturday, November 14th, 3:00 PM",
+   "eventPageSays": "2026-11-14 15:00",
+   "eventPage": "https://www.lesswrong.com/events/4iNmmyrLALGr6d8tw/krasnoyarsk-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Bratislava",
+   "directorySays": "Saturday, November 21st, 7:00 PM",
+   "eventPageSays": "2026-11-21 19:00",
+   "eventPage": "https://www.lesswrong.com/events/TmkAipoHNfv8QqMdY/bratislava-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Madrid",
+   "directorySays": "Sunday, October 25th, 11:00 AM",
+   "eventPageSays": "2026-10-25 11:00",
+   "eventPage": "https://www.meetup.com/effective-altruism-madrid/events/316950223/"
+  },
+  {
+   "city": "Santiago De Compostela",
+   "directorySays": "Saturday, October 24th, 4:30 PM",
+   "eventPageSays": "2026-10-24 16:30",
+   "eventPage": "https://www.lesswrong.com/events/xxn73EutMk3xLsYFe/santiago-de-compostela-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Seville",
+   "directorySays": "Saturday, November 28th, 12:00 PM",
+   "eventPageSays": "2026-11-28 12:00",
+   "eventPage": "https://www.lesswrong.com/events/6zKwxQBiYTbS3e7Lo/seville-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Gothenburg",
+   "directorySays": "Saturday, November 7th, 4:00 PM",
+   "eventPageSays": "2026-11-07 16:00",
+   "eventPage": "https://www.lesswrong.com/events/32dtG4bKL2D7JEirp/gothenburg-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Geneva",
+   "directorySays": "Saturday, October 25th, 6:00 PM",
+   "eventPageSays": "2026-10-25 17:00",
+   "eventPage": "https://www.lesswrong.com/events/aKzrKCEhuiH8yjRCo/geneva-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "İstanbul",
+   "directorySays": "Saturday, October 31st, 3:00 PM",
+   "eventPageSays": "2026-10-31 15:00",
+   "eventPage": "https://www.lesswrong.com/events/HzNpFYzuGRpknJiP2/istanbul-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Birmingham",
+   "directorySays": "Sunday, November 1st, 2:00 PM",
+   "eventPageSays": "2026-11-01 14:00",
+   "eventPage": "https://www.lesswrong.com/events/JuWp9W8PAGCjwyewn/birmingham-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Cambridge, Uk",
+   "directorySays": "Saturday, October 17th, 2:00 PM",
+   "eventPageSays": "2026-10-17 14:00",
+   "eventPage": "https://www.lesswrong.com/events/WMbYtZzFdTQrNRiKB/cambridge-uk-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "London",
+   "directorySays": "Thursday, November 12th, 7:00 PM",
+   "eventPageSays": "2026-11-12 19:00",
+   "eventPage": "https://www.lesswrong.com/events/YF6xNjqz8dCnoDkLd/london-united-kingdom-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Oxford",
+   "directorySays": "Saturday, October 17th, 3:00 PM",
+   "eventPageSays": "2026-10-17 15:00",
+   "eventPage": "https://www.lesswrong.com/events/2ZrhqtT8dkZ7Mppjm/oxford-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Reading",
+   "directorySays": "Saturday, November 21st, 2:00 PM",
+   "eventPageSays": "2026-11-21 14:00",
+   "eventPage": "https://www.lesswrong.com/events/5GhY4NYFmzZKBRvpy/reading-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Edmonton",
+   "directorySays": "Thursday, October 22nd, 7:00 PM",
+   "eventPageSays": "2026-10-22 19:00",
+   "eventPage": "https://www.lesswrong.com/events/ZHfnentPfBBA7B8wq/acx-meetups-everywhere-6"
+  },
+  {
+   "city": "London",
+   "directorySays": "Saturday, October 24th, 2:00 PM",
+   "eventPageSays": "2026-10-24 14:00",
+   "eventPage": "https://www.lesswrong.com/events/oNkmNzhNbGikn9dqw/london-ontario-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Montreal",
+   "directorySays": "Saturday, October 17th, 1:00 PM",
+   "eventPageSays": "2026-10-17 13:00",
+   "eventPage": "https://www.lesswrong.com/events/4AKK4Pxju3tNPNoyG/acx-meetups-everywhere-fall-2026-montreal-qc"
+  },
+  {
+   "city": "Toronto",
+   "directorySays": "Sunday, November 8th, 2:00 PM",
+   "eventPageSays": "2026-11-08 14:00",
+   "eventPage": "https://www.lesswrong.com/events/pjKuZGJzmtnzMdF58/fall-2026-acx-schelling-meetup"
+  },
+  {
+   "city": "Victoria",
+   "directorySays": "Monday, October 26th, 6:30 PM",
+   "eventPageSays": "2026-10-26 18:30",
+   "eventPage": "https://www.lesswrong.com/events/TyKeiXPqFmvvmASqA/victoria-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Waterloo",
+   "directorySays": "Thursday, October 22nd, 6:30 PM",
+   "eventPageSays": "2026-10-22 18:30",
+   "eventPage": "https://www.lesswrong.com/events/fSeB3YEA8QvS5o7wH/acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Mexico City",
+   "directorySays": "Saturday, November 21st, 4:00 PM",
+   "eventPageSays": "2026-11-21 16:00",
+   "eventPage": "https://www.lesswrong.com/events/88rhpRAd5dRsc8N2B/mexico-city-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Phoenix",
+   "directorySays": "Sunday, October 25th, 1:30 PM",
+   "eventPageSays": "2026-10-25 13:30",
+   "eventPage": "https://www.lesswrong.com/events/Moj7LTqYdwbwQ5EPw/acx-phoenix-october-2026-meetup-meetups-everywhere-feature"
+  },
+  {
+   "city": "Rogers",
+   "directorySays": "Wednesday, October 21st, 6:00 PM",
+   "eventPageSays": "2026-10-21 18:00",
+   "eventPage": "https://www.lesswrong.com/events/hKuyxouqJ35D9gnnu/rogers-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "San Francisco",
+   "directorySays": "Saturday, October 24th, 1:00 PM",
+   "eventPageSays": "2026-10-24 13:00",
+   "eventPage": "https://www.lesswrong.com/events/huiWRwyZhoF7m6qva/acx-everywhere-fall-26"
+  },
+  {
+   "city": "Boulder",
+   "directorySays": "Sunday, October 25th, 4:00 PM",
+   "eventPageSays": "2026-10-25 16:00",
+   "eventPage": "https://www.lesswrong.com/events/mqKGZLXmhnhu2w9Jr/boulder-acx-fall-2026-meetup"
+  },
+  {
+   "city": "Denver",
+   "directorySays": "Sunday, October 18th, 12:00 PM",
+   "eventPageSays": "2026-10-18 12:00",
+   "eventPage": "https://www.lesswrong.com/events/XxiLfwFvLtBSXHhYa/denver-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "New Haven",
+   "directorySays": "Saturday, November 14th, 4:00 PM",
+   "eventPageSays": "2026-11-14 16:00",
+   "eventPage": "https://www.lesswrong.com/events/28v4fyfvcp9NBfu5u/new-haven-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "St. Petersburg",
+   "directorySays": "Saturday, November 7th, 6:00 PM",
+   "eventPageSays": "2026-11-07 18:00",
+   "eventPage": "https://www.lesswrong.com/events/pq8G5c8un5QAmAcFn/st-petersburg-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Atlanta",
+   "directorySays": "Saturday, November 14th, 2:00 PM",
+   "eventPageSays": "2026-11-14 14:00",
+   "eventPage": "pick!"
+  },
+  {
+   "city": "Blue Ridge",
+   "directorySays": "Saturday, November 7th, 11:00 AM",
+   "eventPageSays": "2026-11-07 11:00",
+   "eventPage": "https://www.lesswrong.com/events/r3fX6wp3kPrvRpPQA/blue-ridge-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "South Bend",
+   "directorySays": "Thursday, November 12th, 7:00 PM",
+   "eventPageSays": "2026-11-12 19:00",
+   "eventPage": "https://www.lesswrong.com/events/eXja7yoozwkMGAw4t/south-bend-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Des Moines",
+   "directorySays": "Friday, October 16th, 5:30 PM",
+   "eventPageSays": "2026-10-16 17:30",
+   "eventPage": "https://www.lesswrong.com/events/YR6QvrWm4JoDmAx6G/des-moines-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Northampton",
+   "directorySays": "Saturday, November 21st, 6:00 PM",
+   "eventPageSays": "2026-11-21 18:00",
+   "eventPage": "https://www.lesswrong.com/events/SrcKuFd2wJ7HGitiB/northampton-ma-area-acx-meetup-fall-2026-meetups-everywhere"
+  },
+  {
+   "city": "East Lansing",
+   "directorySays": "Saturday, November 7th, 3:00 PM",
+   "eventPageSays": "2026-11-07 15:00",
+   "eventPage": "https://www.lesswrong.com/events/2yKCYvpKXibGfyL5Q/east-lansing-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "St. Louis",
+   "directorySays": "Saturday, October 24th, 4:00 PM",
+   "eventPageSays": "2026-10-24 16:00",
+   "eventPage": "https://www.lesswrong.com/events/MKy9bWwwL48vM5yBm/st-louis-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Princeton",
+   "directorySays": "Saturday, November 21st, 1:00 PM",
+   "eventPageSays": "2026-11-21 13:00",
+   "eventPage": "https://www.lesswrong.com/events/jYF8mg4Li8dP4ZXBZ/princeton-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Albuquerque",
+   "directorySays": "Saturday, November 14th, 2:00 PM",
+   "eventPageSays": "2026-11-14 14:00",
+   "eventPage": "https://www.lesswrong.com/events/TQLvAY7N4CZRZYrqt/albuquerque-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Albany",
+   "directorySays": "Sunday, November 8th, 1:00 PM",
+   "eventPageSays": "2026-11-08 13:00",
+   "eventPage": "https://www.lesswrong.com/events/9aTMb5DcvSaHBgxgj/albany-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Brooklyn",
+   "directorySays": "Saturday, October 24th, 2:00 PM",
+   "eventPageSays": "2026-10-24 14:00",
+   "eventPage": "https://www.lesswrong.com/events/iFn38ceNfPvk8nJyz/brooklyn-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Ithaca",
+   "directorySays": "Friday, November 6th, 7:00 PM",
+   "eventPageSays": "2026-11-06 19:00",
+   "eventPage": "https://www.lesswrong.com/events/q8pPLwZrYjbr7XGu5/ithaca-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Rochester",
+   "directorySays": "Tuesday, October 27th, 6:00 PM",
+   "eventPageSays": "2026-10-27 18:00",
+   "eventPage": "https://www.lesswrong.com/events/cLiZZqpwrA8xHoJdG/rochester-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Greenville",
+   "directorySays": "Saturday, November 7th, 11:00 AM",
+   "eventPageSays": "2026-11-07 11:00",
+   "eventPage": "https://www.lesswrong.com/events/XhrKcxvksnpMfZBaA/greenville-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Fargo",
+   "directorySays": "Saturday, November 7th, 9:00 AM",
+   "eventPageSays": "2026-11-07 09:00",
+   "eventPage": "https://www.lesswrong.com/events/Z7MoYnFKPzNgGotaK/fargo-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Oklahoma City",
+   "directorySays": "Saturday, October 24th, 1:30 PM",
+   "eventPageSays": "2026-10-24 13:30",
+   "eventPage": "https://www.lesswrong.com/events/keyopCDYnNDRNwars/oklahoma-city-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Gettysburg",
+   "directorySays": "Saturday, November 14th, 2:00 PM",
+   "eventPageSays": "2026-11-14 14:00",
+   "eventPage": "https://www.lesswrong.com/events/Lptv8NHseedJAJ49W/gettysburg-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Harrisburg",
+   "directorySays": "Saturday, November 14th, 3:00 PM",
+   "eventPageSays": "2026-11-14 15:00",
+   "eventPage": "https://www.lesswrong.com/events/iqyBBHCJEwB7owcfa/acx-harrisburg-november-networking-2026"
+  },
+  {
+   "city": "Dallas",
+   "directorySays": "Sunday, November 22nd, 1:00 PM",
+   "eventPageSays": "2026-11-22 13:00",
+   "eventPage": "https://www.lesswrong.com/events/7MLzBdjydkE3NpQpp/dallas-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "San Antonio",
+   "directorySays": "Sunday, November 1st, 1:00 PM",
+   "eventPageSays": "2026-11-01 13:00",
+   "eventPage": "https://www.lesswrong.com/events/GXo2BcP5hmGf7ZE5c/san-antonio-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Richmond",
+   "directorySays": "Friday, November 13th, 6:30 PM",
+   "eventPageSays": "2026-11-13 18:30",
+   "eventPage": "https://www.lesswrong.com/events/PJhiCCAQovXcHCNvk/richmond-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Bellevue",
+   "directorySays": "Sunday, October 25th, 2:00 PM",
+   "eventPageSays": "2026-10-25 14:00",
+   "eventPage": "https://www.lesswrong.com/events/Ndyr2B6LEEBkYEJay/bellevue-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Seattle",
+   "directorySays": "Wednesday, October 28th, 6:00 PM",
+   "eventPageSays": "2026-10-28 18:00",
+   "eventPage": "https://www.lesswrong.com/events/8N9iGKxXmqsz6cAks/seattle-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Chapecó",
+   "directorySays": "Saturday, November 21st, 3:00 PM",
+   "eventPageSays": "2026-11-21 15:00",
+   "eventPage": "https://www.lesswrong.com/events/p5nRvuqSrozS3rux5/chapeco-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Porto Alegre",
+   "directorySays": "Saturday, October 31st, 3:00 PM",
+   "eventPageSays": "2026-10-31 15:00",
+   "eventPage": "https://www.lesswrong.com/events/kNY4djN9hwWFZD4BP/porto-alegre-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Asunción",
+   "directorySays": "Tuesday, October 20th, 2:00 PM",
+   "eventPageSays": "2026-10-20 14:00",
+   "eventPage": "https://www.lesswrong.com/events/89sjAcPXPyn3suHh4/asuncion-acx-meetups-everywhere-fall-2026"
+  },
+  {
+   "city": "Montevideo",
+   "directorySays": "Sunday, October 25th, 5:00 PM",
+   "eventPageSays": "2026-10-25 17:00",
+   "eventPage": "https://www.lesswrong.com/events/BriHRphrFs9gnLyyx/montevideo-acx-meetups-everywhere-fall-2026"
+  }
+ ]
+}

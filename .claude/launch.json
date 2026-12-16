@@ -1,0 +1,1 @@
+{ "version": "0.0.1", "configurations": [{ "name": "still-says", "runtimeExecutable": "npx", "runtimeArgs": ["convex", "dev", "--start", "vite --port 5173 --strictPort"], "port": 5173 }] }
